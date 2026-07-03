@@ -1,0 +1,2 @@
+just example file to understand git
+just another line of text
